@@ -1,0 +1,191 @@
+.home {
+  min-height: 100vh;
+
+  background-color: #f9fafb;
+
+  transition: 0.3s;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+  width: 90%;
+
+  max-width: 1200px;
+
+  margin: auto;
+
+  padding: 90px 20px;
+
+  text-align: center;
+}
+
+/* BADGE */
+
+.hero-badge {
+  display: inline-block;
+
+  padding: 10px 18px;
+
+  margin-bottom: 24px;
+
+  border-radius: 999px;
+
+  background-color: #2563eb;
+
+  color: white;
+
+  font-size: 0.95rem;
+
+  font-weight: 600;
+}
+
+/* TITLE */
+
+.hero-section h1 {
+  font-size: 3.8rem;
+
+  line-height: 1.15;
+
+  color: #111827;
+
+  margin-bottom: 22px;
+
+  font-weight: 800;
+
+  transition: 0.3s;
+}
+
+/* SUBTITLE */
+
+.hero-section p {
+  max-width: 760px;
+
+  margin: auto;
+
+  margin-bottom: 40px;
+
+  color: #6b7280;
+
+  font-size: 1.1rem;
+
+  line-height: 1.8;
+
+  transition: 0.3s;
+}
+
+/* =========================
+   HERO STATS
+========================= */
+
+.hero-stats {
+  margin-top: 65px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 100px;
+
+  flex-wrap: wrap;
+}
+
+/* SIMPLE CARD */
+
+.stat-card {
+  text-align: center;
+
+  transition: 0.3s;
+}
+
+.stat-icon {
+  font-size: 2rem;
+
+  color: #2563eb;
+
+  margin-bottom: 14px;
+}
+
+.stat-card h3 {
+  font-size: 2rem;
+
+  color: #111827;
+
+  margin-bottom: 8px;
+
+  font-weight: 800;
+}
+
+.stat-card p {
+  color: #6b7280;
+
+  font-size: 1rem;
+
+  font-weight: 600;
+}
+
+/* HOVER */
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+.dark-mode .home {
+  background-color: #111827;
+}
+
+.dark-mode .hero-section h1 {
+  color: #ffffff;
+}
+
+.dark-mode .hero-section p {
+  color: #d1d5db;
+}
+
+.dark-mode .stat-card h3 {
+  color: white;
+}
+
+.dark-mode .stat-card p {
+  color: #d1d5db;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .hero-section h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .hero-section {
+    padding: 70px 15px;
+  }
+
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-badge {
+    font-size: 0.85rem;
+  }
+
+}

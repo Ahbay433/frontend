@@ -1,0 +1,30 @@
+.grammar-page {
+  width: 90%;
+  max-width: 1100px;
+
+  margin: auto;
+
+  padding: 60px 0;
+}
+
+.grammar-page h1 {
+  text-align: center;
+
+  font-size: 2.8rem;
+
+  color: #111827;
+
+  margin-bottom: 15px;
+}
+
+.grammar-page p {
+  text-align: center;
+
+  color: #6b7280;
+
+  margin-bottom: 40px;
+
+  font-size: 1.05rem;
+
+  line-height: 1.7;
+}

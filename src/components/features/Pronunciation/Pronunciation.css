@@ -1,0 +1,60 @@
+.pronunciation-container {
+  margin-top: 25px;
+
+  background-color: white;
+
+  padding: 25px;
+
+  border-radius: 12px;
+
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.pronunciation-container h2 {
+  margin-bottom: 18px;
+
+  color: #111827;
+}
+
+.pronunciation-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.pronunciation-header p {
+  font-size: 1.3rem;
+
+  font-weight: 600;
+
+  color: #374151;
+}
+
+.pronunciation-header button {
+  width: 55px;
+  height: 55px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background-color: var(--color-primary);
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 1.4rem;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+.pronunciation-header button:hover {
+  background-color: #1d4ed8;
+}

@@ -1,0 +1,91 @@
+/* DARK MODE */
+
+.dark-mode {
+  background-color: #111827;
+
+  color: white;
+}
+
+/* BODY */
+
+.dark-mode body {
+  background-color: #111827;
+
+  color: white;
+}
+
+/* HEADINGS */
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode h5,
+.dark-mode h6 {
+  color: #ffffff;
+}
+
+/* TEXT */
+
+.dark-mode p,
+.dark-mode span,
+.dark-mode label,
+.dark-mode a,
+.dark-mode li {
+  color: #e5e7eb;
+}
+
+/* INPUTS */
+
+.dark-mode input,
+.dark-mode textarea,
+.dark-mode select {
+  background-color: #1f2937;
+
+  color: white;
+
+  border: 1px solid #374151;
+}
+
+/* PLACEHOLDER */
+
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+  color: #9ca3af;
+}
+
+/* CARDS */
+
+.dark-mode .word-card,
+.dark-mode .meaning-container,
+.dark-mode .translation-container,
+.dark-mode .synonyms-container,
+.dark-mode .antonyms-container,
+.dark-mode .pronunciation-container,
+.dark-mode .translate-box,
+.dark-mode .game-card,
+.dark-mode .grammar-card,
+.dark-mode .idiom-card,
+.dark-mode .ows-card,
+.dark-mode .wotd-card,
+.dark-mode .sentence-card {
+  background-color: #1e293b;
+
+  color: white;
+
+  border: 1px solid #374151;
+}
+
+/* WORD OF DAY CARD */
+
+.dark-mode .wotd-card h2,
+.dark-mode .wotd-card p {
+  color: white;
+}
+
+/* HERO SECTION */
+
+.dark-mode .hero-section h1,
+.dark-mode .hero-section p {
+  color: white;
+}

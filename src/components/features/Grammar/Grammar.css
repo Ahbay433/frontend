@@ -1,0 +1,60 @@
+.grammar-container {
+  margin-top: 30px;
+}
+
+.grammar-container h2 {
+  text-align: center;
+
+  margin-bottom: 25px;
+
+  color: #111827;
+}
+
+.grammar-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 20px;
+}
+
+.grammar-card {
+  background-color: white;
+
+  padding: 25px;
+
+  border-radius: 12px;
+
+  text-align: center;
+
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s;
+
+  cursor: pointer;
+}
+
+.grammar-card:hover {
+  transform: translateY(-5px);
+}
+
+.grammar-card h3 {
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+.grammar-card p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 15px;
+}
+
+.example {
+  display: block;
+  font-size: 0.85rem;
+  color: #6b7280;
+  font-style: italic;
+  padding: 8px;
+  background: #f3f4f6;
+  border-radius: 6px;
+}

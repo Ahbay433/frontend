@@ -1,0 +1,47 @@
+.wordcard {
+  background-color: white;
+
+  padding: 25px;
+
+  border-radius: 14px;
+
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s;
+}
+
+.wordcard:hover {
+  transform: translateY(-5px);
+}
+
+.wordcard h2 {
+  color: #2563eb;
+
+  margin-bottom: 12px;
+
+  text-transform: capitalize;
+}
+
+.meaning {
+  color: #374151;
+
+  line-height: 1.7;
+
+  margin-bottom: 12px;
+}
+
+.translation {
+  display: inline-block;
+
+  background-color: #dcfce7;
+
+  color: #15803d;
+
+  padding: 8px 14px;
+
+  border-radius: 999px;
+
+  font-size: 0.95rem;
+
+  font-weight: 600;
+}

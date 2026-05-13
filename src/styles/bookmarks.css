@@ -1,0 +1,60 @@
+.saved-words-section {
+  margin-top: 60px;
+  padding-bottom: 40px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-header h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-foreground);
+  margin-bottom: 5px;
+}
+
+.section-header p {
+  opacity: 0.6;
+}
+
+.bookmarks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.bookmark-card {
+  padding: 20px;
+  border-radius: 16px;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.bookmark-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-primary);
+}
+
+.bookmark-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  color: var(--color-primary);
+}
+
+.bookmark-card p {
+  font-size: 0.95rem;
+  color: var(--color-foreground);
+  opacity: 0.8;
+}
+
+/* Reusing glass-morphic from DailyWord or globals */
+.glass-morphic {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-md);
+}

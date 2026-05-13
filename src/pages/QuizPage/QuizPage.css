@@ -1,0 +1,30 @@
+.quiz-page {
+  width: 90%;
+  max-width: 1000px;
+
+  margin: auto;
+
+  padding: 60px 0;
+}
+
+.quiz-page h1 {
+  text-align: center;
+
+  font-size: 2.8rem;
+
+  color: #111827;
+
+  margin-bottom: 15px;
+}
+
+.quiz-page p {
+  text-align: center;
+
+  color: #6b7280;
+
+  margin-bottom: 40px;
+
+  font-size: 1.05rem;
+
+  line-height: 1.7;
+}

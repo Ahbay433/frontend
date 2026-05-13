@@ -1,0 +1,25 @@
+.translation-container {
+  margin-top: 25px;
+
+  background-color: white;
+
+  padding: 25px;
+
+  border-radius: 12px;
+
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.translation-container h2 {
+  margin-bottom: 18px;
+
+  color: #111827;
+}
+
+.translation-text {
+  font-size: 1.3rem;
+
+  font-weight: 600;
+
+  color: #15803d;
+}

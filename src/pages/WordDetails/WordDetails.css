@@ -1,0 +1,30 @@
+.worddetails-page {
+  width: 90%;
+  max-width: 900px;
+
+  margin: auto;
+
+  padding: 50px 0;
+}
+
+.word-header {
+  text-align: center;
+
+  margin-bottom: 35px;
+}
+
+.word-header h1 {
+  font-size: 3rem;
+
+  color: #111827;
+
+  margin-bottom: 10px;
+
+  text-transform: capitalize;
+}
+
+.word-header p {
+  color: #6b7280;
+
+  font-size: 1rem;
+}

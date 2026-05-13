@@ -1,0 +1,57 @@
+.notfound-page {
+  min-height: 100vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+  background-color: #f9fafb;
+
+  padding: 20px;
+}
+
+.notfound-page h1 {
+  font-size: 7rem;
+
+  color: #2563eb;
+
+  margin-bottom: 10px;
+}
+
+.notfound-page h2 {
+  font-size: 2rem;
+
+  color: #111827;
+
+  margin-bottom: 15px;
+}
+
+.notfound-page p {
+  color: #6b7280;
+
+  margin-bottom: 25px;
+
+  font-size: 1.05rem;
+}
+
+.notfound-page a {
+  background-color: #2563eb;
+
+  color: white;
+
+  padding: 12px 22px;
+
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+
+.notfound-page a:hover {
+  background-color: #1d4ed8;
+}
